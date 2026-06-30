@@ -2,7 +2,7 @@
 
 # 1. Team Details
 
-# Project Name: HealthHub 
+## Project Name: HealthHub 
 
 # Team Name:Health Hustlers
 
