@@ -1,6 +1,6 @@
 # HealthHub Project Flow Document.
 
-# 1. Team Details
+# 1. Team Details:
 
 ## Project Name: HealthHub 
 
