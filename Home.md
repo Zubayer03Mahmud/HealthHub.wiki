@@ -15,7 +15,9 @@
 6. Protik Das (PD) - 2135
 
 
-##Usage
+# Usage
+
+
 ## User Registration
 
 1. User opens the application.
