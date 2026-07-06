@@ -233,6 +233,20 @@ JSDoc generates professional HTML documentation containing:
 - Type information
 - Searchable documentation pages
 
+## HealthHub Documentation Policy 
+
+For the HealthHub project, all developers must follow these documentation rules: 
+
+- Every exported function must include a JSDoc comment. 
+- All classes, modules, and reusable components must be documented. 
+- API services should specify request parameters and return values. 
+- Asynchronous functions must use the @async annotation. 
+- Custom objects should be documented using @typedef. 
+- Documentation must be updated whenever functionality changes. 
+- Documentation generation should be verified before every major release. 
+
+
+
 ## Advantages
 Using JSDoc in the HealthHub project provides several benefits:
 
@@ -256,6 +270,16 @@ Although JSDoc is highly beneficial, it has some limitations:
 - Writing documentation requires additional development time.
 - Dynamic JavaScript features may not always be fully represented.
 - Large projects require disciplined documentation practices.
+
+## Conclusion 
+
+JSDoc is the official JavaScript documentation tool for the HealthHub project. By following a 
+consistent documentation standard, the development team can produce high-quality, 
+self-explanatory, and maintainable code. Automated documentation generation, improved IDE 
+support, and standardized API references make JSDoc an essential component of the 
+HealthHub software development process, ensuring long-term maintainability and efficient 
+collaboration among team members.
+
 
 
 ## Reference:
