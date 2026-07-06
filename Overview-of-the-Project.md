@@ -20,3 +20,11 @@ HealthHub is a web-based healthcare management system that helps patients access
 1. Notification sounds  
 2. Success alert sounds  
 3. Error notification sounds
+
+## Project Flow
+The diagrams represents the overall project workflow and navigation of the Smart Health Emergency System. It demonstrates the sequence of screens and the movement of users through different functionalities such as emergency services, appointments, ambulance booking, vaccines, anti-venom services, and payments.It also illustrates the navigation structure of the system and shows how users move from one screen to another during different operations.
+
+<img width="2681" height="3449" alt="11111" src="https://github.com/user-attachments/assets/b5e61f1b-dd85-4c2d-8848-c8c06e38673e" />
+<img width="2760" height="3382" alt="2222" src="https://github.com/user-attachments/assets/a7b3beee-4ac7-4a4a-b7cd-11e3395a128f" />
+
+
