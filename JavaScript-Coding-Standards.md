@@ -1,5 +1,5 @@
 # Author
-****Shahriar Nafiz Joy(SNJ),Konok Chandra Ray(KR),Protik Das(PD)****
+****Shahriar Nafiz Joy(SNJ), Konok Chandra Ray(KR), Protik Das(PD)****
 #  Purpose
 This document establishes the official JavaScript coding standards for the HealthHub project. The objective is to ensure that every contributor writes consistent, maintainable, readable, and scalable code throughout the application.
 All JavaScript source code must comply with these standards before being merged into the main branch.
@@ -163,6 +163,106 @@ const patient = {
     email: 'john@example.com',
 };
 ```
+# Arrays
+```js
+const hospitals = [
+    'City Hospital',
+    'Medical College Hospital',
+    'National Heart Institute',
+];
+```
+
+# Functions
+Functions should perform one task only.
+Good
+```js
+function getDoctorName( doctor ) {
+    return doctor.name;
+}
+```
+Avoid creating long functions responsible for multiple operations.
+
+# Arrow Functions
+Use arrow functions for callbacks.
+```js
+const doctorNames = doctors.map(
+    ( doctor ) => doctor.name
+);
+```
+# Comments
+Comments should explain why, not what.
+Good
+```js
+// Retry because network requests occasionally timeout.
+```
+Avoid
+```js
+// Increment counter.
+counter++;
+```
+# Error Handling
+Always handle exceptions.
+```js
+try {
+    await fetchAppointments();
+} catch ( error ) {
+    console.error( error );
+}
+```
+# Imports
+Group imports logically.
+```js
+import React from 'react';
+
+import api from '../api';
+
+import AppointmentCard from '../components/AppointmentCard';
+```
+# File Naming
+Use lowercase **kebab-case.**
+Examples
+```js
+appointment-service.js
+
+hospital-api.js
+
+doctor-profile.js
+
+patient-dashboard.js
+```
+# HealthHub Project Rules
+Every contributor must follow these rules:
+
+* Follow the JavaScript Coding Standards.
+* Use tabs for indentation.
+* Use single quotes for strings.
+* End every statement with a semicolon.
+* Prefer const and let instead of var.
+* Use strict equality (===, !==).
+* Keep functions small and reusable.
+* Avoid global variables.
+* Organize code into reusable modules.
+* Document exported functions with JSDoc.
+* Write meaningful comments that explain the reasoning behind the code.
+* Lint all code using the project's ESLint configuration before committing.
+* Ensure all pull requests pass linting and code review before merging.
+
+# Conclusion
+Following these JavaScript coding standards ensures consistency, maintainability, and scalability across the HealthHub application. By adhering to the WordPress JavaScript Coding Standards and project-specific conventions, developers can produce high-quality code that is easier to understand, test, review, and maintain throughout the project's lifecycle.
+# References
+* [MDN Web Docs – JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+
+* [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
+
+* [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
+
+* [ESLint Documentation](https://eslint.org/docs/latest/)
+
+* [ECMAScript Language Specification](https://tc39.es/ecma262/)
+
+* [JavaScript.info](https://javascript.info/)
+
+
 
 
 
