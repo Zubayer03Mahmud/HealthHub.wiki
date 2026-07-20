@@ -1,0 +1,1 @@
+<img width="2174" height="3234" alt="project_flow_diagram" src="https://github.com/user-attachments/assets/e08ce6c7-c131-4675-9a80-c8068467cc05" />
