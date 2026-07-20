@@ -16,7 +16,7 @@ The Data Flow Diagram (DFD) illustrates how data moves through the **Smart Healt
 
 ## Level 0 Data Flow Diagram (Context Diagram)
 
-![Level 0 DFD](images/DFD0.jpg)
+![Level 0 DFD](images/DFD0.jpeg)
 
 **Figure:** Hand-drawn Level 0 Data Flow Diagram
 
@@ -26,7 +26,7 @@ The Level 0 DFD provides a high-level overview of the Smart Health Emergency Sys
 
 ## Level 1 Data Flow Diagram
 
-![Level 1 DFD](images/DFD1.jpg)
+![Level 1 DFD](images/DFD1.jpeg)
 
 
 **Figure:** Hand-drawn Level 1 Data Flow Diagram
