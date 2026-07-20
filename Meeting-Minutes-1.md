@@ -1,7 +1,7 @@
 ## Date/Location:
 23-06-2026, Google Meet. 
-## Start Time: [10:00pm] 
-## End Time: [10:40pm] 
+### Start Time: [10:00pm] 
+### End Time: [10:40pm] 
 ## Meeting Chair: _ZU_
 ## Meeting Minutes: _JY_
 ## Attendees: 
