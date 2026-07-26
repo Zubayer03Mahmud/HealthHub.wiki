@@ -14,15 +14,9 @@
 ## Decisions: 
 * Confirmed that each team member will complete their assigned UI design before the 
 submission deadline. 
-* Decided to upload all completed UI designs to the Project Wiki by 26-Jul-2026. 
-* Agreed to include DFD Level 0, Level 1, and Level 2 with brief explanations in the Project 
-Wiki. 
-* Confirmed that all Wiki pages, UI designs, and DFD documents will follow a consistent 
-documentation format. 
-* Assigned one team member to perform the final review of the Project Wiki before 
-submission. 
-* Agreed to review overall project progress and resolve any remaining incomplete tasks before 
-the deadline.
+* Decided to upload DFD Level 0, Level 1, and Level 2 with brief explanations in the Project Wiki.
+* Confirmed that any remaining issues in the UI designs or DFD documentation will be resolved before the final submission.
+
 ## Actions: 
 * Complete all assigned UI designs. 
 * Finalize DFD Level 0 with a brief explanation. 
