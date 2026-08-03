@@ -5,15 +5,12 @@
 
 JSDoc is the official documentation tool used in the HealthHub project for documenting JavaScript source code. It enables developers to write structured comments that describe the purpose, parameters, return values, exceptions, and usage of functions, classes, objects, and modules.
 JSDoc automatically generates professional HTML documentation directly from source code comments, making the project easier to understand, maintain, and extend.
-For HealthHub, JSDoc serves as the primary documentation standard for all exported JavaScript modules, APIs, services, and reusable components.
 
 # Purpose
 The HealthHub project uses JSDoc to:
 - Maintain consistent code documentation.
 - Improve code readability.
-- Generate API documentation automatically.
 - Help new developers understand the project quickly.
-- Improve IDE support(VS Code, WebStorm, etc).
 - Reduce maintenance effort.
 - Support future scalability.
 
@@ -24,21 +21,18 @@ JSDoc documentation is required for all major JavaScript modules within HealthHu
 - Doctor Management
 - Hospital Management
 - Appointment System
-- Pharmacy Module
-- Diagnostic Services
 - Ambulance Services
 - Medical Records
 - Notification Services
 - Payment Module
-- Admin Dashboard
-- Utility Functions
-- API Services
+- Dashboard
+
 
 # Installation
 ## Prerequisites
 Before installing JSDoc, ensure the following software is installed:
 - Node.js
-- npm or Yarn
+- npm
 - Git
 - Visual Studio Code (Recommended)
 
@@ -206,20 +200,6 @@ HealthHub developers should follow these documentation practices:
 - Keep documentation synchronized with implementation.
 - Follow consistent formatting across all modules.
 
-## IDE Support
-
-JSDoc integrates with modern development environments, including:
-- Visual Studio Code
-- WebStorm
-- IntelliJ IDEA
-- Eclipse Theia
-
-Benefits include:
-- Intelligent auto-completion
-- Parameter hints
-- Hover documentation
-- Better navigation
-- Improved code readability
 
 ## Generated Documentation
 
@@ -227,34 +207,18 @@ JSDoc generates professional HTML documentation containing:
 --Module documentation
 - Class hierarchy
 - Function descriptions
-- API references
 - Parameter information
 - Return values
 - Type information
 - Searchable documentation pages
 
-## HealthHub Documentation Policy 
-
-For the HealthHub project, all developers must follow these documentation rules: 
-
-- Every exported function must include a JSDoc comment. 
-- All classes, modules, and reusable components must be documented. 
-- API services should specify request parameters and return values. 
-- Asynchronous functions must use the @async annotation. 
-- Custom objects should be documented using @typedef. 
-- Documentation must be updated whenever functionality changes. 
-- Documentation generation should be verified before every major release. 
-
-
-
 ## Advantages
 Using JSDoc in the HealthHub project provides several benefits:
 
-- Automatically generates professional API documentation.
+- Automatically generates professional documentation.
 - Improves code readability and maintainability.
 - Enhances collaboration among team members.
 - Simplifies onboarding for new developers.
-- Provides rich IDE support, including auto-completion and tooltips.
 - Encourages consistent documentation practices.
 - Reduces development and maintenance time.
 - Helps identify incorrect parameter and return types early.
@@ -268,26 +232,18 @@ Although JSDoc is highly beneficial, it has some limitations:
 - Documentation must be updated whenever the source code changes.
 - Poorly maintained comments may become outdated.
 - Writing documentation requires additional development time.
-- Dynamic JavaScript features may not always be fully represented.
 - Large projects require disciplined documentation practices.
 
 ## Conclusion 
 
-JSDoc is the official JavaScript documentation tool for the HealthHub project. By following a 
-consistent documentation standard, the development team can produce high-quality, 
-self-explanatory, and maintainable code. Automated documentation generation, improved IDE 
-support, and standardized API references make JSDoc an essential component of the 
-HealthHub software development process, ensuring long-term maintainability and efficient 
-collaboration among team members.
-
+JSDoc is the official JavaScript documentation tool. By following a consistent documentation standard, the development team can produce high-quality, 
+self-explanatory, and maintainable code, automated documentation generation, and standardized API references make JSDoc an essential component. 
 
 
 ## Reference:
 
 - JSDoc. (n.d.). *Official JSDoc Documentation*. https://jsdoc.app/
-- JSDoc. (n.d.). *Getting Started*. https://jsdoc.app/about-getting-started
 - JSDoc. (n.d.). *Tags Reference*. https://jsdoc.app/index.html#block-tags
-- Mozilla Developer Network (MDN). (n.d.). *JavaScript Guide*. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
 - GitHub Docs. (n.d.). *Basic Writing and Formatting Syntax*. https://docs.github.com/en/get-started/writing-on-github
 - Visual Studio Code. (n.d.). *JavaScript in Visual Studio Code*. https://code.visualstudio.com/docs/languages/javascript
 
