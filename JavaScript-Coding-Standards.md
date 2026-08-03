@@ -9,20 +9,15 @@ These standards apply to all JavaScript files within the HealthHub project, incl
 * Hospital Management
 * Doctor Management
 * Appointment System
-* Pharmacy Module
-* Diagnostic Services
 * Ambulance Services
 * Medical Records
 * Notification System
-* Administrative Dashboard
-* Shared Utilities and API Services
+* Dashboard
 # Coding Principles
 Developers should follow these core principles:
 * Write clean and readable code.
 * Keep code simple and maintainable.
-* Follow the Single Responsibility Principle (SRP).
 * Avoid duplicate code.
-* Prefer reusable components and utility functions.
 * Use meaningful names for variables, functions, classes, and files.
 * Ensure consistency across the project.
 # Naming Conventions
@@ -230,23 +225,6 @@ doctor-profile.js
 
 patient-dashboard.js
 ```
-# HealthHub Project Rules
-Every contributor must follow these rules:
-
-* Follow the JavaScript Coding Standards.
-* Use tabs for indentation.
-* Use single quotes for strings.
-* End every statement with a semicolon.
-* Prefer const and let instead of var.
-* Use strict equality (===, !==).
-* Keep functions small and reusable.
-* Avoid global variables.
-* Organize code into reusable modules.
-* Document exported functions with JSDoc.
-* Write meaningful comments that explain the reasoning behind the code.
-* Lint all code using the project's ESLint configuration before committing.
-* Ensure all pull requests pass linting and code review before merging.
-
 # Conclusion
 Following these JavaScript coding standards ensures consistency, maintainability, and scalability across the HealthHub application. By adhering to the WordPress JavaScript Coding Standards and project-specific conventions, developers can produce high-quality code that is easier to understand, test, review, and maintain throughout the project's lifecycle.
 # References
