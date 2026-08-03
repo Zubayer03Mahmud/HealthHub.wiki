@@ -533,7 +533,6 @@ Failure:
 * The application shall be responsive on desktop, tablet, and mobile devices.
 * Error messages shall be clear and understandable.
 * Navigation between different modules shall be consistent throughout the system.
-* Users should be able to complete common tasks with minimal training.
 
 ### 3.2.5 Availability
 
@@ -592,7 +591,7 @@ Failure:
 * The system database shall be backed up regularly.
 * Backup data shall be securely stored.
 * The system shall restore data efficiently in case of hardware failure or accidental data loss.
-* Recovery procedures shall minimize service interruption.
+
 
 
 
