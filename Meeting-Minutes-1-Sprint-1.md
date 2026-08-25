@@ -17,6 +17,7 @@
 | Zubayer Mahmud | Project Lead | Present |
 | Shahriar Nafiz Joy | Developer | Present |
 | Md. Al Amin | Developer | Present |
+| Konok Chandra Ray | Developer | Present |
 
 ---
 
