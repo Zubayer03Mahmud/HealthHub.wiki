@@ -40,7 +40,7 @@
     * Working on the assigned feature.
     * Committing changes.
     * Pushing code to GitHub.
-    *Creating a Pull Request when required.
+    * Creating a Pull Request when required.
 * Discuss any problems related to GitHub, branching, or development setup.
 * Set action items for each team member's assigned sprint task.
 * Schedule the next meeting to review sprint progress and submitted code.
